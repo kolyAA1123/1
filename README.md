@@ -40,6 +40,7 @@
 | Функции и графики | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_sources.zip) |
 | Прикладные задачи | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_sources.zip) |
 | Целые числа и последовательности | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_sources.zip) |
+| Планиметрия | [MP4](https://media.githubusercontent.com/media/kolyAA1123/1/main/planimetriya_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_sources.zip) |
 
 # Кванты, фотоэффект, СТО и ядерная физика — с вашим голосом
 
