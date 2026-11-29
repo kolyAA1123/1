@@ -23,6 +23,7 @@
 | Алгебраические выражения и уравнения | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_sources.zip) |
 | Стереометрия (расширенная версия) | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_polnaya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_polnaya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_polnaya_sources.zip) |
 | Функции и графики (расширенная версия) | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_sources.zip) |
+| Тригонометрия (расширенная версия с отбором на окружности) | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_sources.zip) |
 
 # Кванты, фотоэффект, СТО и ядерная физика — с вашим голосом
 
