@@ -35,6 +35,7 @@
 | Финансовые задачи | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_sources.zip) |
 | Степени и логарифмы | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_sources.zip) |
 | Неравенства | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_sources.zip) |
+| Алгебраические выражения и уравнения | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_sources.zip) |
 
 # Кванты, фотоэффект, СТО и ядерная физика — с вашим голосом
 
