@@ -25,6 +25,15 @@
 | Функции и графики (расширенная версия) | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_polnaya_sources.zip) |
 | Тригонометрия (расширенная версия с отбором на окружности) | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_polnaya_sources.zip) |
 
+### Тематические фильмы с теорией и упражнениями из пособий
+
+| Тема | Фильм | TXT | Исходники |
+| --- | --- | --- | --- |
+| Тригонометрия | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_sources.zip) |
+| Векторы на плоскости | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/vektory_na_ploskosti_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/vektory_na_ploskosti_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/vektory_na_ploskosti_s_materialami_sources.zip) |
+| Многочлены и квадратные уравнения | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/mnogochleny_i_kvadratnye_uravneniya_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/mnogochleny_i_kvadratnye_uravneniya_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/mnogochleny_i_kvadratnye_uravneniya_s_materialami_sources.zip) |
+| Финансовые задачи | [MP4](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_1080p.mp4) | [TXT](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_tekst.txt) | [ZIP](https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_sources.zip) |
+
 # Кванты, фотоэффект, СТО и ядерная физика — с вашим голосом
 
 Озвученная версия **55:43, 1920×1080, 60 кадров/с**. Все 108 реплик
