@@ -1,0 +1,140 @@
+﻿Математика. Видео и тексты
+Длительность указана в формате часы:минуты:секунды.
+
+Планиметрия
+1/7 — 1:27:17
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part01_tekst.txt
+2/7 — 1:22:03
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part02_tekst.txt
+3/7 — 1:23:55
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part03_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part03_tekst.txt
+4/7 — 1:24:17
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part04_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part04_tekst.txt
+5/7 — 1:21:14
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part05_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part05_tekst.txt
+6/7 — 1:21:40
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part06_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part06_tekst.txt
+7/7 — 1:21:58
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part07_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/planimetriya_s_materialami_v2_part07_tekst.txt
+
+Векторы на плоскости
+Целиком — 0:28:05
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/vektory_na_ploskosti_s_materialami_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/vektory_na_ploskosti_s_materialami_tekst.txt
+
+Стереометрия
+1/4 — 1:18:32
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part01_tekst.txt
+2/4 — 1:20:22
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part02_tekst.txt
+3/4 — 1:15:10
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part03_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part03_tekst.txt
+4/4 — 1:02:41
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part04_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stereometriya_s_materialami_v2_part04_tekst.txt
+
+Комбинаторика и вероятность
+1/3 — 1:28:23
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part01_tekst.txt
+2/3 — 1:28:18
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part02_tekst.txt
+3/3 — 1:28:11
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part03_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/kombinatorika_i_veroyatnost_s_materialami_part03_tekst.txt
+
+Алгебраические выражения и уравнения
+1/2 — 0:55:51
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_part01_tekst.txt
+2/2 — 0:34:57
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/algebraicheskie_vyrazheniya_i_uravneniya_s_materialami_part02_tekst.txt
+
+Многочлены и квадратные уравнения
+Целиком — 0:36:11
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/mnogochleny_i_kvadratnye_uravneniya_s_materialami_v2_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/mnogochleny_i_kvadratnye_uravneniya_s_materialami_v2_tekst.txt
+
+Степени и логарифмы
+1/2 — 0:53:52
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_v2_part01_tekst.txt
+2/2 — 0:52:45
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/stepeni_i_logarifmy_s_materialami_v2_part02_tekst.txt
+
+Производная и первообразная
+1/2 — 0:58:47
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/proizvodnaya_i_pervoobraznaya_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/proizvodnaya_i_pervoobraznaya_s_materialami_v2_part01_tekst.txt
+2/2 — 1:08:05
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/proizvodnaya_i_pervoobraznaya_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/proizvodnaya_i_pervoobraznaya_s_materialami_v2_part02_tekst.txt
+
+Прикладные задачи
+1/2 — 1:25:06
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_v2_part01_tekst.txt
+2/2 — 1:25:28
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/prikladnye_zadachi_s_materialami_v2_part02_tekst.txt
+
+Функции и графики
+1/2 — 1:20:29
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_v2_part01_tekst.txt
+2/2 — 1:22:13
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/funktsii_i_grafiki_s_materialami_v2_part02_tekst.txt
+
+Тригонометрия
+1/3 — 1:10:40
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part01_tekst.txt
+2/3 — 1:05:05
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part02_tekst.txt
+3/3 — 0:58:21
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part03_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/trigonometriya_s_materialami_v2_part03_tekst.txt
+
+Неравенства
+1/2 — 0:57:35
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_v2_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_v2_part01_tekst.txt
+2/2 — 1:05:16
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_v2_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/neravenstva_s_materialami_v2_part02_tekst.txt
+
+Финансовые задачи
+Целиком — 0:47:21
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/finansovye_zadachi_s_materialami_tekst.txt
+
+Уравнения и неравенства с параметром
+1/2 — 0:55:00
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/uravneniya_i_neravenstva_s_parametrom_s_materialami_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/uravneniya_i_neravenstva_s_parametrom_s_materialami_part01_tekst.txt
+2/2 — 0:41:23
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/uravneniya_i_neravenstva_s_parametrom_s_materialami_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/uravneniya_i_neravenstva_s_parametrom_s_materialami_part02_tekst.txt
+
+Целые числа и последовательности
+1/2 — 0:54:12
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_part01_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_part01_tekst.txt
+2/2 — 0:52:08
+MP4 https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_part02_1080p.mp4
+TXT https://raw.githubusercontent.com/kolyAA1123/1/main/tselye_chisla_i_posledovatelnosti_s_materialami_part02_tekst.txt
